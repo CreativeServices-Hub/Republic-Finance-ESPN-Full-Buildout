@@ -2,7 +2,9 @@
 
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
-lib.ssMetadata = [];
+lib.ssMetadata = [
+		{name:"1280x418_atlas_1", frames: [[0,0,1280,418],[1282,0,1280,418],[2564,0,1280,418],[0,420,1280,418],[1282,420,1280,418],[2564,420,1280,418],[0,840,1280,418],[1282,840,1280,418],[2564,840,1280,418]]}
+];
 
 
 (lib.AnMovieClip = function(){
@@ -25,67 +27,70 @@ lib.ssMetadata = [];
 
 
 
-(lib.gold = function() {
-	this.initialize(img.gold);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+(lib.RepublicFinance_0002s_0000_RFLogo = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0000s_0000_ShopNow = function() {
-	this.initialize(img.RogersandHolland_0000s_0000s_0000_ShopNow);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0000s_0000_Rectangle4 = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0000s_0001_Rectangle1 = function() {
-	this.initialize(img.RogersandHolland_0000s_0000s_0001_Rectangle1);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0000s_0001_ChatGPTImageApr29202603_48_43PM = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0001_Rectangle2 = function() {
-	this.initialize(img.RogersandHolland_0000s_0001_Rectangle2);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0001_OH_RepublicFinanceLLCNMLS182116VA_RepublicFinance = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be = function() {
-	this.initialize(img.RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0002_Prequalifywithnoimpacttoyourcreditscore = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0005_fallpromoHPHerodesktop = function() {
-	this.initialize(img.RogersandHolland_0000s_0005_fallpromoHPHerodesktop);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0003_GetStarted = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(5);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0001s_0000_Layer7 = function() {
-	this.initialize(img.RogersandHolland_0001s_0000_Layer7);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0004_PersonalLoansFrom200025000 = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0001s_0006_ExactlyWhatYouNeed = function() {
-	this.initialize(img.RogersandHolland_0001s_0006_ExactlyWhatYouNeed);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0005_Rectangle1 = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(7);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter = function() {
-	this.initialize(img.RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.RepublicFinance_0002s_0006_VectorSmartObject = function() {
+	this.initialize(ss["1280x418_atlas_1"]);
+	this.gotoAndStop(8);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind = function() {
-	this.initialize(img.RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
 
-
-(lib.Symbol9 = function(mode,startPosition,loop,reversed) {
+(lib.Symbol4 = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -97,31 +102,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0000s_0000_ShopNow();
-
-	this.instance_1 = new lib.RogersandHolland_0000s_0000s_0001_Rectangle1();
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
-
-	this._renderFirstFrame();
-
-}).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.Symbol6 = function(mode,startPosition,loop,reversed) {
-if (loop == null) { loop = true; }
-if (reversed == null) { reversed = false; }
-	var props = new Object();
-	props.mode = mode;
-	props.startPosition = startPosition;
-	props.labels = {};
-	props.loop = loop;
-	props.reversed = reversed;
-	cjs.MovieClip.apply(this,[props]);
-
-	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0001_Rectangle2();
+	this.instance = new lib.RepublicFinance_0002s_0004_PersonalLoansFrom200025000();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
@@ -131,7 +112,7 @@ if (reversed == null) { reversed = false; }
 p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
 
 
-(lib.Symbol5 = function(mode,startPosition,loop,reversed) {
+(lib.Symbol3 = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -143,7 +124,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0005_fallpromoHPHerodesktop();
+	this.instance = new lib.RepublicFinance_0002s_0002_Prequalifywithnoimpacttoyourcreditscore();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
@@ -165,9 +146,11 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0001s_0006_ExactlyWhatYouNeed();
+	this.instance = new lib.RepublicFinance_0002s_0003_GetStarted();
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+	this.instance_1 = new lib.RepublicFinance_0002s_0005_Rectangle1();
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	this._renderFirstFrame();
 
@@ -187,7 +170,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind();
+	this.instance = new lib.RepublicFinance_0002s_0006_VectorSmartObject();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
@@ -209,81 +192,109 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_7
-	this.instance = new lib.RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be();
+	// Layer_5
+	this.instance = new lib.RepublicFinance_0002s_0001_OH_RepublicFinanceLLCNMLS182116VA_RepublicFinance();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(240));
 
-	// Layer_11
-	this.instance_1 = new lib.Symbol9("synched",0);
-	this.instance_1.setTransform(210.9,357.05,0.1304,0.1304,0,0,0,210.8,356.9);
-	this.instance_1.alpha = 0;
-	this.instance_1._off = true;
-
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(89).to({_off:false},0).to({regX:210.9,regY:357.1,scaleX:1,scaleY:1,y:357.1,alpha:1},17,cjs.Ease.backOut).wait(134));
-
-	// Layer_8
-	this.instance_2 = new lib.Symbol6("synched",0);
-	this.instance_2.setTransform(640,209,1,1,0,0,0,640,209);
-
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(240));
-
 	// Layer_6
-	this.instance_3 = new lib.Symbol5("synched",0);
-	this.instance_3.setTransform(640,209,1,1,0,0,0,640,209);
+	this.instance_1 = new lib.RepublicFinance_0002s_0000_RFLogo();
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(240));
+
+	// Layer_7
+	this.instance_2 = new lib.Symbol4("synched",0);
+	this.instance_2.setTransform(676.05,115,0.059,0.059,0,0,0,676.1,115.2);
+	this.instance_2._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(2).to({_off:false},0).to({regY:115,scaleX:1,scaleY:1,x:676.1},23,cjs.Ease.quartOut).wait(215));
+
+	// Layer_8 (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	var mask_graphics_18 = new cjs.Graphics().p("Eg22AAPIAAgdMBttAAAIAAAdg");
+	var mask_graphics_19 = new cjs.Graphics().p("Eg22AB8IAAj3MBttAAAIAAD3g");
+	var mask_graphics_20 = new cjs.Graphics().p("Eg22ADeIAAm7MBttAAAIAAG7g");
+	var mask_graphics_21 = new cjs.Graphics().p("Eg22AE1IAAppMBttAAAIAAJpg");
+	var mask_graphics_22 = new cjs.Graphics().p("Eg22AGCIAAsDMBttAAAIAAMDg");
+	var mask_graphics_23 = new cjs.Graphics().p("Eg22AHFIAAuJMBttAAAIAAOJg");
+	var mask_graphics_24 = new cjs.Graphics().p("Eg22AIAIAAv/MBttAAAIAAP/g");
+	var mask_graphics_25 = new cjs.Graphics().p("Eg22AIyIAAxjMBttAAAIAARjg");
+	var mask_graphics_26 = new cjs.Graphics().p("Eg22AJcIAAy3MBttAAAIAAS3g");
+	var mask_graphics_27 = new cjs.Graphics().p("Eg22AJ/IAAz9MBttAAAIAAT9g");
+	var mask_graphics_28 = new cjs.Graphics().p("Eg22AKcIAA03MBttAAAIAAU3g");
+	var mask_graphics_29 = new cjs.Graphics().p("Eg22AKzIAA1lMBttAAAIAAVlg");
+	var mask_graphics_30 = new cjs.Graphics().p("Eg22ALFIAA2JMBttAAAIAAWJg");
+	var mask_graphics_31 = new cjs.Graphics().p("Eg22ALTIAA2lMBttAAAIAAWlg");
+	var mask_graphics_32 = new cjs.Graphics().p("Eg22ALcIAA23MBttAAAIAAW3g");
+	var mask_graphics_33 = new cjs.Graphics().p("Eg22ALjIAA3FMBttAAAIAAXFg");
+	var mask_graphics_34 = new cjs.Graphics().p("Eg22ALnIAA3NMBttAAAIAAXNg");
+	var mask_graphics_35 = new cjs.Graphics().p("Eg22ALpIAA3RMBttAAAIAAXRg");
+	var mask_graphics_36 = new cjs.Graphics().p("Eg22ALqIAA3TMBttAAAIAAXTg");
+	var mask_graphics_37 = new cjs.Graphics().p("Eg22ALqIAA3TMBttAAAIAAXTg");
+
+	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:null,x:0,y:0}).wait(18).to({graphics:mask_graphics_18,x:351.2502,y:289.2024}).wait(1).to({graphics:mask_graphics_19,x:351.2277,y:288.3744}).wait(1).to({graphics:mask_graphics_20,x:351.2075,y:287.6342}).wait(1).to({graphics:mask_graphics_21,x:351.1899,y:286.9754}).wait(1).to({graphics:mask_graphics_22,x:351.1737,y:286.3944}).wait(1).to({graphics:mask_graphics_23,x:351.1602,y:285.8864}).wait(1).to({graphics:mask_graphics_24,x:351.1481,y:285.4454}).wait(1).to({graphics:mask_graphics_25,x:351.1377,y:285.0674}).wait(1).to({graphics:mask_graphics_26,x:351.1291,y:284.7479}).wait(1).to({graphics:mask_graphics_27,x:351.1215,y:284.481}).wait(1).to({graphics:mask_graphics_28,x:351.1161,y:284.2623}).wait(1).to({graphics:mask_graphics_29,x:351.1111,y:284.0873}).wait(1).to({graphics:mask_graphics_30,x:351.1076,y:283.9513}).wait(1).to({graphics:mask_graphics_31,x:351.1044,y:283.8492}).wait(1).to({graphics:mask_graphics_32,x:351.1026,y:283.7758}).wait(1).to({graphics:mask_graphics_33,x:351.1017,y:283.7264}).wait(1).to({graphics:mask_graphics_34,x:351.1008,y:283.6967}).wait(1).to({graphics:mask_graphics_35,x:351.0999,y:283.6814}).wait(1).to({graphics:mask_graphics_36,x:351.0999,y:283.676}).wait(1).to({graphics:mask_graphics_37,x:351.0999,y:283.5747}).wait(203));
 
 	// Layer_4
-	this.instance_4 = new lib.RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter();
+	this.instance_3 = new lib.Symbol3("synched",0);
+	this.instance_3.setTransform(672,201,1.097,1.097,0,0,0,640,209);
+	this.instance_3._off = true;
 
-	this.instance_5 = new lib.RogersandHolland_0001s_0000_Layer7();
+	var maskedShapeInstanceList = [this.instance_3];
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4}]}).wait(240));
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
 
-	// Layer_5
-	this.instance_6 = new lib.Symbol2("synched",0);
-	this.instance_6.setTransform(670.05,223.05,0.2404,0.2031,0,0,0,640,209);
-	this.instance_6.alpha = 0;
-	this.instance_6._off = true;
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(18).to({_off:false},0).to({scaleX:1,scaleY:1,x:640,y:209},19,cjs.Ease.backOut).wait(203));
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(39).to({_off:false},0).to({scaleX:1,scaleY:1,x:640,y:209,alpha:1},20,cjs.Ease.cubicOut).wait(181));
+	// Layer_3
+	this.instance_4 = new lib.Symbol2("synched",0);
+	this.instance_4.setTransform(1116.2,299,0.1028,0.1028,0,0,0,1116.2,299);
+	this.instance_4._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(74).to({_off:false},0).to({scaleX:1,scaleY:1},15,cjs.Ease.backOut).wait(151));
+
+	// Layer_9 (mask)
+	var mask_1 = new cjs.Shape();
+	mask_1._off = true;
+	mask_1.graphics.p("AylJ7IAAz1MAlLAAAIAAT1g");
+	mask_1.setTransform(807.225,299.55);
 
 	// Layer_2
-	this.instance_7 = new lib.Symbol1("synched",0);
-	this.instance_7.setTransform(640,249,1,1,0,0,0,640,209);
-	this.instance_7.alpha = 0;
+	this.instance_5 = new lib.Symbol1("synched",0);
+	this.instance_5.setTransform(392.9,209,1,1,0,0,0,640,209);
+	this.instance_5._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_7).to({y:209,alpha:1},20,cjs.Ease.cubicOut).wait(220));
+	var maskedShapeInstanceList = [this.instance_5];
+
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask_1;
+	}
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(59).to({_off:false},0).to({x:640},24,cjs.Ease.quartOut).wait(157));
 
 	// Layer_1
-	this.instance_8 = new lib.gold();
+	this.instance_6 = new lib.RepublicFinance_0002s_0000s_0000_Rectangle4();
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(240));
+	this.instance_7 = new lib.RepublicFinance_0002s_0000s_0001_ChatGPTImageApr29202603_48_43PM();
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_7},{t:this.instance_6}]}).wait(240));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(621.8,178.3,751,279.7);
+p.nominalBounds = new cjs.Rectangle(540.6,182.5,753.9,246.2);
 // library properties:
 lib.properties = {
-	id: 'A226A0B252274A57A01145FEF9BEF44D',
+	id: 'F06F031F48D54421B491C4DE9E34CC60',
 	width: 1280,
 	height: 418,
 	fps: 30,
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/gold.jpg", id:"gold"},
-		{src:"images/RogersandHolland_0000s_0000s_0000_ShopNow.png", id:"RogersandHolland_0000s_0000s_0000_ShopNow"},
-		{src:"images/RogersandHolland_0000s_0000s_0001_Rectangle1.png", id:"RogersandHolland_0000s_0000s_0001_Rectangle1"},
-		{src:"images/RogersandHolland_0000s_0001_Rectangle2.png", id:"RogersandHolland_0000s_0001_Rectangle2"},
-		{src:"images/RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be.png", id:"RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be"},
-		{src:"images/RogersandHolland_0000s_0005_fallpromoHPHerodesktop.png", id:"RogersandHolland_0000s_0005_fallpromoHPHerodesktop"},
-		{src:"images/RogersandHolland_0001s_0000_Layer7.png", id:"RogersandHolland_0001s_0000_Layer7"},
-		{src:"images/RogersandHolland_0001s_0006_ExactlyWhatYouNeed.png", id:"RogersandHolland_0001s_0006_ExactlyWhatYouNeed"},
-		{src:"images/RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter.png", id:"RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter"},
-		{src:"images/RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind.png", id:"RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind"}
+		{src:"images/1280x418_atlas_1.png", id:"1280x418_atlas_1"}
 	],
 	preloads: []
 };
@@ -321,7 +332,7 @@ an.bootstrapCallback=function(fnCallback) {
 };
 
 an.compositions = an.compositions || {};
-an.compositions['A226A0B252274A57A01145FEF9BEF44D'] = {
+an.compositions['F06F031F48D54421B491C4DE9E34CC60'] = {
 	getStage: function() { return exportRoot.stage; },
 	getLibrary: function() { return lib; },
 	getSpriteSheet: function() { return ss; },
